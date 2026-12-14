@@ -1,0 +1,19 @@
+{
+  "selected_ordinary_grade_sha256": "f1f9eda256d48bda61684f0b0694ab0c605908d461763b69bab72be2b1a19dc7",
+  "checkpoint": {
+    "repository": "google/gemma-4-26B-A4B-it",
+    "revision": "4d7ae4984b7db7de8f8457170b3f1a419ee76d52",
+    "sha256": {
+      "chat_template.jinja": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+      "config.json": "ed0c1eb3633de771906e9ba004a44cc5635bcc06ee2062077c3d2e88a50707d3",
+      "tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+      "tokenizer_config.json": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633"
+    }
+  },
+  "files": {
+    "development.jsonl": "71724559aa74122bb020f43d411e9d98675b19aa636c053ae617df7e4fc2bbc7",
+    "development.sources.jsonl": "1c25e113bda56caeb33001439a1a75ef315bb3caff5a3d67f1ec5f7c17f0f04c",
+    "train.jsonl": "0bd8e0da6279068c9d046d9299b2f0501b04033454394da6e0e17b3dc70c98a5",
+    "train.sources.jsonl": "7d5436434cfebf873ffbaf1ab60906792983345937091879d2c6258042418a36"
+  }
+}

@@ -1,0 +1,420 @@
+{
+  "surrol_source_pin": "a903fa6de40b41e1cad12ddd2d4a6758ec78e817",
+  "files": [
+    {
+      "path": "surgical_needle_regrasp/scene.py",
+      "bytes": 3386,
+      "sha256": "2ba5cb5ef8cd63ee32c7b9bd6464b1d77895fc59f1aaf59877cb1e8e59a8a355"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/LICENSE",
+      "bytes": 1069,
+      "sha256": "8a1e004ee5e24aed8914d54338e2e459b7de7cbc6f4caad1e5d08afe084ae073"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/README.md",
+      "bytes": 707,
+      "sha256": "d3042cad89938fc3b83f7c1f398c476c5aa9aacf6dbd435298d0f7985738add7"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/needle/meshes/needle_40mm.obj",
+      "bytes": 56351,
+      "sha256": "ddea04f00c271bc8875db59e8ca3c9cf7046310967e7ebd33d4459ca6bd3d50c"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/needle/meshes/needle_40mm_vhacd.obj",
+      "bytes": 21194,
+      "sha256": "8327b960be8f6292363688727ef28f57ffa7669f77365a254b1309081cd568f2"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/needle/needle_40mm.urdf",
+      "bytes": 4495,
+      "sha256": "ed68984e3ae35c9d7e40f01d25bace0e55e933eea4f15fb0595441151edcc1b9"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/README.md",
+      "bytes": 1288,
+      "sha256": "49a3ed292635014acf4141b60d0d57d3e59e50b582e8459295ab937214a3a40e"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/collision/base_link.STL",
+      "bytes": 17884,
+      "sha256": "ddeb6204f24e4e98297743842a45bb2b55cc6f74ead0025fece2dceb110dedb0"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/collision/main_insertion_link.STL",
+      "bytes": 18084,
+      "sha256": "c34e97fbae493db661b1a73a268dc3ff924356d0d2636c76ab735ff790dc65c7"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/collision/pitch_back_link.STL",
+      "bytes": 18284,
+      "sha256": "25df8d61780cca3dea6fcd8dcc251e18946fee5205a408aed8e9adc9a39c175f"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/collision/pitch_bottom_link.STL",
+      "bytes": 18284,
+      "sha256": "62028935a241459e006bcc66e5f88bc44510026c6ad57edaf4588a244c62552d"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/collision/pitch_end_link.STL",
+      "bytes": 18184,
+      "sha256": "39ced50c925931e86580267d277f372811bc6969a07443ddad7009875ce7c38b"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/collision/pitch_front_link.STL",
+      "bytes": 18184,
+      "sha256": "310bfc8a952fa1047726df1e5f0ad3ee19e83a882ccde91d88df97d73c1d9d8c"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/collision/pitch_top_link.STL",
+      "bytes": 18384,
+      "sha256": "627386fc8fe536fbcd25bc518f74c33ce941d1314bd5dca2f263f9845b0fa847"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/collision/tool_gripper1_link.STL",
+      "bytes": 18084,
+      "sha256": "69a57608e36884103ec0a43a46ba0ea3a2e9f7b8079164d715e44a2ad1884611"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/collision/tool_gripper1_link_vhacd.obj",
+      "bytes": 6680,
+      "sha256": "5e595c5eff171c90fcef4d75597a4517d0e903e87c65b2d92e0bf7ce13f6bf58"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/collision/tool_gripper1_link_wide_vhacd.obj",
+      "bytes": 13944,
+      "sha256": "86b55eb98bd8b14d9b9696fde1b4fb2991246ecf81234710325150afddd3fe6a"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/collision/tool_gripper2_link.STL",
+      "bytes": 18084,
+      "sha256": "ab60e6a9f96934bb52256a5a5fab060ca5c318304506ec29ae592c948a7ee2cc"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/collision/tool_gripper2_link_vhacd.obj",
+      "bytes": 6267,
+      "sha256": "f04554a827b28987095933aea6815211167875a0c25fb9ee41caa89d8950bd5c"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/collision/tool_gripper2_link_wide_vhacd.obj",
+      "bytes": 13219,
+      "sha256": "d7d27fcd4ffe059fa2ab30a86a89f621bf6d36ee31eae0ce0e37d0eb7551a180"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/collision/tool_pitch_link.STL",
+      "bytes": 18084,
+      "sha256": "380947c2e0352f30155261ea3d5011c6eb9a450da0d980c17ce2bf86691378f8"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/collision/tool_roll_link.STL",
+      "bytes": 18184,
+      "sha256": "33057ea35af44d9a019dd617fbe82bb9ceebdebf31fc4b856aa49a3dbb84695a"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/collision/tool_yaw_link.STL",
+      "bytes": 4884,
+      "sha256": "09bc3484135e551932042a270a4bb71b4ccd08656f13c61f74bb16ba1ea1aa1a"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/collision/yaw_link.STL",
+      "bytes": 17834,
+      "sha256": "bd6410578ded904e59101543282b89223a4e08b89c1e954f0db0d87b389981f2"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/visual/base_link.STL",
+      "bytes": 136384,
+      "sha256": "d3ce4e3912399951276a6c981ea73eac7924d26250a39098a80d92f16cb1ac9c"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/visual/main_insertion_link.STL",
+      "bytes": 84984,
+      "sha256": "f4193ad1de717e4d3438af4f78d77653a3e954043ca9d67e84fd5f9ab871545b"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/visual/main_insertion_link_1.obj",
+      "bytes": 48013,
+      "sha256": "f68cab28dbd43c625e5618a5bb298f81d2a7df3e6214ebfc1e02a533c74ded78"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/visual/main_insertion_link_2.obj",
+      "bytes": 39754,
+      "sha256": "ae19094bf6ef1d096bb57f6f73d0729a3e40033349c97c194ea66f40b4f17206"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/visual/main_insertion_link_3.obj",
+      "bytes": 3753,
+      "sha256": "0d55950ec692223a8615b247da6ec0ce3fcdc487b9c07c1d24eab9d919280d84"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/visual/pitch_back_link.STL",
+      "bytes": 73984,
+      "sha256": "27e0b570de5d78fd0b3a2c8f666e9e59e22d7cb69a93b5fb0e39a7872765293e"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/visual/pitch_bottom_link.STL",
+      "bytes": 88484,
+      "sha256": "9dc3068dff075c400a982fb5e5656cfb6f21e8bc7414f10a7cb2a205e15c248c"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/visual/pitch_end_link.STL",
+      "bytes": 89084,
+      "sha256": "949122d32fc205e639c28f729a8f51f0b456f23c220729bee59d9dd4beed02ca"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/visual/pitch_front_link.STL",
+      "bytes": 19684,
+      "sha256": "00badb9308587c47867635113ded6a31a371d264ba47190ab5f5053172483fcf"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/visual/pitch_top_link.STL",
+      "bytes": 41484,
+      "sha256": "f2749fa6949ddb837162e78d8ef19eafe7e52fbf82081f9c4a40df4ab68e4cce"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/visual/tool_gripper1_link.STL",
+      "bytes": 64884,
+      "sha256": "605968ecfae853f80a690ec0c2449890168d383d5f4092ac8f4ebebf8583c7ac"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/visual/tool_gripper1_link.obj",
+      "bytes": 83927,
+      "sha256": "b647321b30143ca7015120bda1e163f3fa42e57cda20981acc5ab7f47c0c4155"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/visual/tool_gripper1_link_wide.obj",
+      "bytes": 87679,
+      "sha256": "a661c61ec9354cbdeb04e336031784ee131c7bd9764c621bee1d3b6d885a3db5"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/visual/tool_gripper2_link.STL",
+      "bytes": 64884,
+      "sha256": "8f4b041d872a15520ae095768f9c95e54b85469ebff9cda1698593199bc5d7a3"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/visual/tool_gripper2_link.obj",
+      "bytes": 82973,
+      "sha256": "8e49203fe99fa78beb6e49efbf8aba3ca21c99e90326e857402a12cf0ff6f0dd"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/visual/tool_gripper2_link_wide.obj",
+      "bytes": 88113,
+      "sha256": "899a3264c40f9069ab13cbefd92e85f9750a6bf014701267db5a8bcad3862f03"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/visual/tool_pitch_link.STL",
+      "bytes": 100084,
+      "sha256": "f067901e324a84ceb0d3bda498a5c8d5bd977c741ef9111e81ef143e7d2629b1"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/visual/tool_roll_link.STL",
+      "bytes": 24284,
+      "sha256": "5f847b435ebc501345ae7c6fa31edee811ab3008d1b804849e12d3c94f3f8107"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/visual/tool_yaw_link.STL",
+      "bytes": 4884,
+      "sha256": "09bc3484135e551932042a270a4bb71b4ccd08656f13c61f74bb16ba1ea1aa1a"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/meshes/visual/yaw_link.STL",
+      "bytes": 207984,
+      "sha256": "a8f9b1c2d93acd034eea51fb455e3eccb9b0d0a329cbf0017665192b05e00e62"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/psm.urdf",
+      "bytes": 20351,
+      "sha256": "119d9b0416bb50dfdeb8509e622c5312a590173af0d5c49facc0983433aad020"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/psm/psm_ori.urdf",
+      "bytes": 16252,
+      "sha256": "50ef620ebb1fa0a201bc46292fcb23f70e35b6118a630fea25149caa90a04639"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/sphere/sphere.urdf",
+      "bytes": 562,
+      "sha256": "444b2e58e0bb367d4bfbfd511b0089a303cfdb7f970a5f01b3020b6d991ce3cf"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/table/meshes/part0.obj",
+      "bytes": 9331,
+      "sha256": "1394510b556021e85b7a0e5993efc185e6e02122ed1f07af63e89ede24ce95ef"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/table/meshes/part1.obj",
+      "bytes": 1855014,
+      "sha256": "2334e22c0396793432d078674f96ecf44b15db7464f9cb65708463266ccf5724"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/table/meshes/part2.obj",
+      "bytes": 120450,
+      "sha256": "91fef88ef6a8f88d06a3e69c3536e0ce5f27c0ec96fae719c8cd6ebb45d8ee6d"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/table/meshes/table.mtl",
+      "bytes": 582,
+      "sha256": "a683f9caa8f36d1f042b2d4ce6709f4f6825cbb9000d1bdf09cd4c5c37cf08c5"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/table/meshes/table.obj",
+      "bytes": 1735402,
+      "sha256": "747889463decb02af5c8abf736cf4017f5e08dc7d0342184f6e6e1eac57d34d1"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/table/table.urdf",
+      "bytes": 2341,
+      "sha256": "1e3ab4027d41a76c7ae45a8d4609d85e9e54e63d8196859fc11afc6c2379e367"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/tray/meshes/pad.mtl",
+      "bytes": 226,
+      "sha256": "37152cb70e9f1f683ee2f71ab5607b2fef048ad2520dda508ff945e59a146dd3"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/tray/meshes/pad.obj",
+      "bytes": 115148,
+      "sha256": "9dfa743d9dffc982c8d0d2968fa59700359a9763b9c266d8a443bc38ea7870e7"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/tray/meshes/tray.mtl",
+      "bytes": 229,
+      "sha256": "bcc25e1cdbe93f3164f70a6250e6e23049048cfb194da9ae420e787cd1d6ed03"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/tray/meshes/tray.obj",
+      "bytes": 747345,
+      "sha256": "79b5fc855404955766f9fc379068d622b5ed47313b8d98efc9654111da5457ef"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/assets/tray/tray_pad.urdf",
+      "bytes": 4888,
+      "sha256": "93def9637a53acedd97ccdfaea720aa5fcbf4deb50e1b661d73f80114db625cc"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/const.py",
+      "bytes": 125,
+      "sha256": "7819177e9691c4c992f8ba879aa7a1a442e89bedab910abfb77badf25223d5ff"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/data/README.md",
+      "bytes": 757,
+      "sha256": "f34229aebf613104502aed88002cc22c0d5fd94ae11d4547a70f7dafdfa59953"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/data/data_generation.py",
+      "bytes": 3624,
+      "sha256": "46310c2efa0069fb8a90a1f8e6eadc7bda6a9d8195f8f449a1ccc3779f8b3578"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/gym/__init__.py",
+      "bytes": 1321,
+      "sha256": "6c76d17b939470ffef7175db4eee4a9e124ad44155093a7d622e2246c0b6eb8a"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/gym/surrol_env.py",
+      "bytes": 8688,
+      "sha256": "23709c9160344cce790ca6eef08386c394356d948013782392c2f73cf9663896"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/gym/surrol_goalenv.py",
+      "bytes": 774,
+      "sha256": "3c45e072637d0dc534022555f9a3a2ee9c374726fcee0851be6f79cd76bdc324"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/robots/README.md",
+      "bytes": 644,
+      "sha256": "2db158a8e4167ee3c1d29debc3b05cc1e981828fcfebec046472d930afb08208"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/robots/arm.py",
+      "bytes": 14275,
+      "sha256": "57c1c1d7c391e64f66654ef91b17f858ab95db9208018ff10ab470c33f3d4ce8"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/robots/ecm.py",
+      "bytes": 8235,
+      "sha256": "30ac3e452d32a118e4714ea2ecfaec485dd3e0301ca7987ab1c889e4a05e94a0"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/robots/psm.py",
+      "bytes": 7988,
+      "sha256": "2e620ab75520cd694d043c54e919e03d6ff01d3a13054c85499cc0c07a31a771"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/tasks/ecm_active_track.py",
+      "bytes": 6081,
+      "sha256": "c950bfba95aec14f88942899d7514fddd09f758baa5c55af5804e77a9bc6735b"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/tasks/ecm_env.py",
+      "bytes": 6299,
+      "sha256": "71d034004306e5fb8071294aa3a9452c8fd9363cad1878e49695acf196df65e1"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/tasks/ecm_misorient.py",
+      "bytes": 8362,
+      "sha256": "d369b17eae65f2a9a494ac57e408fc934e8e98bcb92dc42db9fea0e530eda018"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/tasks/ecm_reach.py",
+      "bytes": 2082,
+      "sha256": "43c6c4ef35d5301c0f5c5269bcba838741cbaa7661a7981503065ec7b2a19c3a"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/tasks/ecm_static_track.py",
+      "bytes": 4964,
+      "sha256": "1786635b16b4fae78f0b0d077ee68b897fd5b53c49ebd756b2306efe432b2734"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/tasks/gauze_retrieve.py",
+      "bytes": 5404,
+      "sha256": "a9e4baf731baa4b8354d88612f8b7ed4753e6da8906535f8fd623182549525b5"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/tasks/needle_pick.py",
+      "bytes": 6214,
+      "sha256": "9840ace93e9e9578f50a80125446750a4a7fd2c542815ed5ac4f6140c95d705a"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/tasks/needle_reach.py",
+      "bytes": 3203,
+      "sha256": "c1bf175dc0d56a73efb95bd2e3a6a31af90d50a4788da4189adefb4720d761a6"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/tasks/needle_regrasp_bimanual.py",
+      "bytes": 9365,
+      "sha256": "cff6a2ada1d4f24c3575073fab1a3b49a40d9efc9f62083bed26da84d56e2e2b"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/tasks/peg_transfer.py",
+      "bytes": 6379,
+      "sha256": "ed754f8693701cbb95b1f1b87b5e760c70e7b7d62fdc5fb8ea40cac66fbad7e0"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/tasks/peg_transfer_bimanual.py",
+      "bytes": 10695,
+      "sha256": "c4322415427c2d403e2aa16a1bbb59ab6cc677c54d7194b4fe6b36d067fb49a4"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/tasks/psm_env.py",
+      "bytes": 21919,
+      "sha256": "1b9e0c652b0f46070daadbab04c1504365a5d1a493c255c42d137e1c76cb26ca"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/utils/pybullet_utils.py",
+      "bytes": 25717,
+      "sha256": "246db941d52e33a9836bc4c68f423b3ccc52ed5509c01c7785ebbdf101f384d7"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/utils/robotics.py",
+      "bytes": 1712,
+      "sha256": "b7aec341c8c1b917756c9f341dfae44c79e15fa2549dd2711a9406eccc44407a"
+    },
+    {
+      "path": "surgical_needle_regrasp/upstream/surrol/utils/utils.py",
+      "bytes": 8144,
+      "sha256": "d9af951ba0193b1183c177cc3f181fabe10a83c8707a2cc1c1613aa24f2aca5d"
+    }
+  ]
+}

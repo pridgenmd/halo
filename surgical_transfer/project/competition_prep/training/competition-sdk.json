@@ -1,0 +1,12 @@
+{
+  "reference": "ffb603ee6bd0a5871c033688b2b83c6dc599be0e",
+  "files": {
+    "scripts/training/sft.py": "22b192b0451d3c5f1e7ab726921b18398146df791138309a5cb014b233a57ec6",
+    "halo/trainers/sft.py": "7ed286c85304030d88849371c101042e5d98865bfc8d412dac9b11c1ce8f7cc6",
+    "halo/entrypoints/script.py": "177826b162a19aa0901cd299476077fee004cb21d0d8ff09b42ce5dab9d3ea65",
+    "halo/entrypoints/model_setup.py": "56eaf1870b97ce1e9d09ddd3227cb02be9881d0cfacfb2e351a1c7878965583f",
+    "halo/entrypoints/data_setup.py": "f07c67145825d99ae2867ff8cb088d76d422947389cfdc0054ed8e8e8192e18a",
+    "halo/model_loading/tokenizer_setup.py": "f129acd87e1e421b06f0f6ae1fd6232071cc41da085eda4a98f8bfee47aa6c62",
+    "scripts/after_training/merge_peft_adapters.py": "12d02f984a12645bae049f7ee38713fe173239386600d5c5631afed631c868ba"
+  }
+}

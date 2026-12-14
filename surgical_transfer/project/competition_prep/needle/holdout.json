@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "reserved_for": "First paired needle handoff after block training, before any needle-handoff imitation or live practice",
+  "task": "NeedleRegrasp-v0",
+  "upstream_commit": "a903fa6de40b41e1cad12ddd2d4a6758ec78e817",
+  "seeds": [4807101,4807102,4807103,4807104,4807105,4807106,4807107,4807108,4807109,4807110,4807111,4807112,4807113,4807114,4807115,4807116],
+  "case_order": "Ascending seed. Primary denominator is sixteen scheduled first attempts per checkpoint.",
+  "layout_status_at_reservation": "Never reset or rolled out by this preparation. Native fingerprints are first recorded at locked evaluation.",
+  "families": "Reserve every descendant of each seed, including mirrored scenes, prefixes, alternate actions and camera renders. Quarantine exact or materially duplicated layouts found at evaluation and disclose them. No replacement after outcomes.",
+  "controls": "Identical checkpoint lineage and common needle pickup/placement experience. Compare prior block exchange with matched prior block practice without exchange. Record demonstrations, command count, optimizer steps, compute and rollout serving. The stronger third comparator is coordinated two-arm practice without exchange.",
+  "first_exposure": "Before any test resets, hash each trained checkpoint, prompts, calibration, camera feature reader, task label, action schema, simulator revision, physics mode, grader, decoding settings and rollout budget. Use the same locked stack for each condition. Check all sixteen paired initial states for equality.",
+  "budget": "One independent attempt per checkpoint per seed, 50 native decisions (10 simulated seconds). No retries in primary results. Record transport failure, invalid physics, malformed action, incomplete rollout and endpoint failure separately.",
+  "endpoints": "Proposed until clinical reviewer selects the task-specific grip and target. Report sustained independent possession, bilateral contact geometry, donor clearance, drops, clashes and native landmark success separately. Report full technique over all 16 scheduled layouts, policy-paired wins, losses and ties. Single-checkpoint contrasts do not estimate variation across training runs.",
+  "further_training": "Use disjoint training layouts for later direct needle-handoff adaptation. An evaluation repeated after inspecting these outcomes is a follow-up. Reserve fresh evaluations for new model-selection cycles."
+}

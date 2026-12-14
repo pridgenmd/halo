@@ -1,0 +1,83 @@
+{
+  "task_id": "needle-handoff-carry-stereo-v3",
+  "candidate": [
+    "v12_1_stage1_sft_1292",
+    "v12_3_stage3c_smpo_55"
+  ],
+  "base": {
+    "chat_template.jinja": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+    "config.json": "ed0c1eb3633de771906e9ba004a44cc5635bcc06ee2062077c3d2e88a50707d3",
+    "generation_config.json": "d4226bbe3117d2d253ba4609720ba82c6c4ce4627a9a6ae05387c78983ac03de",
+    "model-00001-of-00002.safetensors": "1127684971bbca40465435a5cad69d67ad603bf5e61c6dfd5561fae4a3bcfdb3",
+    "model-00002-of-00002.safetensors": "aab47033e1e8a492ef8e581efae1cf36478d0433567e7729b3c1728bc8970db7",
+    "model.safetensors.index.json": "907826a6e46ff454272bd6db1fee629d5531a2303be22986d825a0871d7dc7a7",
+    "processor_config.json": "32bdf45d2ad4cc29a0822ddd157a182de76644f0419a6228d151495256e9813c",
+    "tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+    "tokenizer_config.json": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633"
+  },
+  "trained": {
+    "chat_template.jinja": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+    "config.json": "ed0c1eb3633de771906e9ba004a44cc5635bcc06ee2062077c3d2e88a50707d3",
+    "generation_config.json": "d4226bbe3117d2d253ba4609720ba82c6c4ce4627a9a6ae05387c78983ac03de",
+    "model-00001-of-00011.safetensors": "570c62ce002c4dc60470396c097f0abdd20e565703422e0f6c115de153786abb",
+    "model-00002-of-00011.safetensors": "aa03c00d1262d3f99914a35f18dd62baa9d65c504f145db825b088cf587f0ab0",
+    "model-00003-of-00011.safetensors": "661af98e3828ccd76d69196ddc61b7ce29af6348a6e5d6030c6b1a4c2f03a45e",
+    "model-00004-of-00011.safetensors": "fe21e4bc2c46d695781cd4113b8e7a1d5160283595be786ffbbc167989ea3332",
+    "model-00005-of-00011.safetensors": "d18e24d94c59c1ff5c3868120f43d56b0d5706d17454010ea5c76ca5aee3ba49",
+    "model-00006-of-00011.safetensors": "9c0f2fa55bb03feb4f0195d1a668372beb9ba7843b7b72a0b01dd4b70fa69bca",
+    "model-00007-of-00011.safetensors": "968f1d4cb9e6d5c75bb14167b5569f46706087c2875c134379ca6c5cde8ddb79",
+    "model-00008-of-00011.safetensors": "26a53ac85fecd5c3344844b462e4ba4f6c3d07afc493cbeff87da3112e524324",
+    "model-00009-of-00011.safetensors": "54fe76de8e0a2c6b49a7d9497d7226044c7c0f26f9acd3eb82fbd550eb2039f9",
+    "model-00010-of-00011.safetensors": "172dacc33f824999861259c4b2948bbb016bb041b1345b92806d870965b98be5",
+    "model-00011-of-00011.safetensors": "20b224a19751acf9c0cbf81a8d4a58719d6416202ef77f63a5e353d8cf22577b",
+    "model.safetensors.index.json": "74c02a0979ef7fca1bd09dd397efa706e202a68e92bcfda796f25d44d45b864e",
+    "processor_config.json": "32bdf45d2ad4cc29a0822ddd157a182de76644f0419a6228d151495256e9813c",
+    "tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+    "tokenizer_config.json": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633"
+  },
+  "stages": [
+    {
+      "stage": "adapters/stage1_sft_final",
+      "base": "google/gemma-4-26B-A4B-it",
+      "config_sha256": "2b871dad73fc2c1222c48b26f1beb31c98a8154a4c15d2d448e397b00f03f53a",
+      "adapter_sha256": "09788d549f88a418609b46340e0fb8d506a0cbc98711ff7eac90dcaefddf8e44",
+      "training_seed": 421,
+      "training_ranks": 1,
+      "step": 1292,
+      "config": "sft_v12_1.yaml",
+      "training_config_sha256": "80d0589360407f09376509a489920ef35e6d793e498d8c7b406a6971a89d03e1"
+    },
+    {
+      "stage": "outputs/stage3c_smpo/checkpoint-55",
+      "base": "/content/v12_1_work/outputs/stage1_sft_merged",
+      "config_sha256": "a6e056f7000794cf631e6812c5080e1fbef1923a02c91b55ac00cfd0efa86a78",
+      "adapter_sha256": "d2dd6408e27785b8db912fd65bea23fe1877cf351036d79bd3118c2c7b8a0559",
+      "training_seed": 423,
+      "training_ranks": 1,
+      "step": 55,
+      "config": "stage3c_smpo.yaml",
+      "training_config_sha256": "2216a3723ed8aefcaab35c99d9aeada7e5261de9a433bd331f811930d086b9e2"
+    }
+  ],
+  "assets": {
+    "needle_transfer/evaluate.py": "f831c1a90901bf29ead59aeaf03775982584d871af78a8c831688779a315c69c",
+    "needle_transfer/tip_task.py": "7636a26d969e6e8f78bf122a29bb7ce0ffbfce53b0de252e6d4bd0eac509af9b",
+    "needle_transfer/poke.py": "73f2d5abed6ae43a70747b3d24c13bf9dc6d18c109d322a2943dfc3e0bb56f6a",
+    "needle_transfer/criteria.py": "dfd8246fe8961e10dcab5bef42f848937498924ea1335ac4be9f66537c5e4932",
+    "needle_transfer/grip_reward.py": "64110bf3a742ea1bb1e51798a6cc7e13eb042a4b1da83e10a63c7ce94490cdd1",
+    "needle_transfer/grip_reward_v1.py": "e1d69863b9395b73915f905bd9df2690d5a325c6c411b0216133a0d3c1b55391",
+    "needle_transfer/stock_episode.py": "488ced44a5891d7731673f718f9283ef281a96a5a328cec14e4c90d3cbf4ba2b",
+    "needle/measurements.py": "df3710fe17865e46fec621d302de092492b301be391ff83a28ea5c8c04965914",
+    "stock_needle_actor/actor.py": "be5119b8258c75b3835031221296ff35102c4a938d9a0fd84b18bcbfe0104faf",
+    "stock_needle_actor/sensors.py": "eaa6639bbfd637a1827ce1d11f72c5c629abe31643365d49856bf1350f7df34b",
+    "stock_needle_actor/development.py": "20e6d5d34261ebeea181049ae897cf2e442976349807a4a8d2c5aa285e015bad",
+    "runtime/files.json": "1ed2c0d0d617d4f1cb7f7acc615f8bc890ebef47a7eb492fcf046c6990094c1c",
+    "paired_grip/rubric.py": "e6a5fa6b9d08b4f648c9180173b16a3adce3d0dd6d37bafced9651daadc6e4ce",
+    "submission_eval.py": "41896c448549d0e97396e64528214d4ac8b2e8bb479fa5694db246d47dfaf4fb"
+  },
+  "protocol_sha256": "e45b667d1213bdbd4471abea54b8f2ae935fa2bb079386229ded2cac753af339",
+  "judge_sha256": "92b51730fafc2533126683da41da89d3b32315b5a2e9288dd29322eb4a0ddb73",
+  "evaluator_sha256": "dde9d6ec0d5ea041f9ba5ab7a3242f925810294e3570a849ce6ba31e4e5e5e9a",
+  "codec_sha256": "1166dd7bc4f71bb0e002da09e055a4a9119e7544563e3dc1abdf7000ca1c0038",
+  "stereo_sensors_sha256": "08bddd89a2911b1689597c638d094fa3f43bb8f15ab8b3c4a3ae46fe36d6363e"
+}

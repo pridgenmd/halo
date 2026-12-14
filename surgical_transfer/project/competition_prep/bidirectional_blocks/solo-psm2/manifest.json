@@ -1,0 +1,14 @@
+{
+  "stage": "solo-psm2",
+  "decisions": 552,
+  "by_family": {
+    "171903": 82,
+    "171905": 90,
+    "171908": 86,
+    "171902": 111,
+    "171907": 100,
+    "171906": 83
+  },
+  "messages_sha256": "eb596b42789d770a821d6410eb40a0b25b764a0b00a7e98bfa4f641a91ee1c0d",
+  "source_archive_sha256": "b8154a41cd0338755c37c7e01d4a76fc4b4dc0a0728e359652edb9bdd44d7201"
+}

@@ -1,0 +1,68 @@
+{
+  "status": "Approach timing review complete on six layouts. Separate 84-decision control set for a matched comparison.",
+  "source_manifest_sha256": "f4ee32e86f86bb169b515f571db694da5cf7b2692ad48a1b4e843a3733776dbf",
+  "messages_sha256": "6c2f114ce05fd4b22f1a15c2c21da6802b486b588657f1ffa3468bd048940f6b",
+  "provenance_sha256": "6f54e9dbddcf212d795416983ff5cea626294c2674210c005558d9c1a2710378",
+  "cases": [
+    {
+      "layout": 183202,
+      "clip": "B04-R1",
+      "film_sha256": "8674b25d3f2c3bc15231aba17a82b046bc5e40380c11f11ffb14a5ce2fa43bd9",
+      "selected": 3,
+      "first_receiver_motion_tick": 41,
+      "trajectory_sha256": "b27a72f6afe8308bb308bbcdae355a5971b1bcff5a1689922b0884597bd2cf18",
+      "source_technique_review": "block-control-review/coordinated-layouts/returned/a79787e798921df24b1fde880c93c2d5693893adec51333f97fb19403db54a46/joined.json",
+      "review_status": "returned"
+    },
+    {
+      "layout": 183203,
+      "clip": "B05-R1",
+      "film_sha256": "551b042a5afda16db700340a93c9ba4bbec7c515a714f8146411ea3f74ef133e",
+      "selected": 3,
+      "first_receiver_motion_tick": 46,
+      "trajectory_sha256": "66fd2a9acd2cb784e70ab76c0671880c9ae03aad6f7e8439fbddcdc9ea5a5ca3",
+      "source_technique_review": "block-control-review/coordinated-layouts/returned/a79787e798921df24b1fde880c93c2d5693893adec51333f97fb19403db54a46/joined.json",
+      "review_status": "returned"
+    },
+    {
+      "layout": 183204,
+      "clip": "B06-R1",
+      "film_sha256": "d98f67763137f0149777a3b3a4e85bef7c831e2973b13831bf325cc9485fbe6b",
+      "selected": 3,
+      "first_receiver_motion_tick": 33,
+      "trajectory_sha256": "18084a6f278de9e555053e2911627c82666ad26bf223583df0d8ebef4f64cac2",
+      "source_technique_review": "block-control-review/coordinated-layouts/returned/a79787e798921df24b1fde880c93c2d5693893adec51333f97fb19403db54a46/joined.json",
+      "review_status": "returned"
+    },
+    {
+      "layout": 183205,
+      "clip": "B01-R1",
+      "film_sha256": "bd0c5caee6c7c33beec0f522308cca77966c150061faf2d8d002667083e0705b",
+      "selected": 46,
+      "first_receiver_motion_tick": 38,
+      "trajectory_sha256": "d4edcbefeef5618c29dbd93a4ddeca4fdd8f45f6ec3b9454344173d2d74c6d23",
+      "source_technique_review": "block-control-review/coordinated-b01/returned/7faf8d9fc05f89b40f8c4ab2f2fd7a5d85133846c9edbb2c6d72c0c210c18014/joined.json",
+      "review_status": "returned"
+    },
+    {
+      "layout": 183206,
+      "clip": "B03-R1",
+      "film_sha256": "2787f1c8ec31d6dd45724ae2cfafaa883679e9e5ccee0560f5c0ef041c82b061",
+      "selected": 11,
+      "first_receiver_motion_tick": 57,
+      "trajectory_sha256": "f952106df3d3c8846b74fa211b343cee66d1bc709742398dda39b85aa0d6f133",
+      "source_technique_review": "block-control-review/coordinated-layouts/returned/a79787e798921df24b1fde880c93c2d5693893adec51333f97fb19403db54a46/joined.json",
+      "review_status": "returned"
+    },
+    {
+      "layout": 194301,
+      "clip": "B02",
+      "film_sha256": "52b56014724e13a6f324e1be7176a36e6b931952b46c2096f4029fda2d929d40",
+      "selected": 18,
+      "first_receiver_motion_tick": 37,
+      "trajectory_sha256": "1810649f47ae6e405506b91fd2fd03ce9b400a906494444d7bbdf9ea266cff3a",
+      "source_technique_review": "block-control-review/returned/7a98e4cb94c0de83cae21439f4bf2245c95b403f5a6fc36b8037d0de144885e2/joined.json",
+      "review_status": "returned"
+    }
+  ]
+}

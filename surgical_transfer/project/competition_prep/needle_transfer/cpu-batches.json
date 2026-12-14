@@ -1,0 +1,17 @@
+{
+  "decisions": 100,
+  "batch_count": 50,
+  "pixel_shapes": {
+    "[2, 2520, 768]": 50
+  },
+  "min_target_tokens": 43,
+  "max_target_tokens": 187,
+  "unique_decision_loss_tokens": 14667,
+  "processor_files": {
+    "chat_template.jinja": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+    "config.json": "ed0c1eb3633de771906e9ba004a44cc5635bcc06ee2062077c3d2e88a50707d3",
+    "processor_config.json": "32bdf45d2ad4cc29a0822ddd157a182de76644f0419a6228d151495256e9813c",
+    "tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+    "tokenizer_config.json": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633"
+  }
+}

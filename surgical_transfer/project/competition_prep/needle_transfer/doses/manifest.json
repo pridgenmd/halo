@@ -1,0 +1,43 @@
+{
+  "task": "needle-handoff-upward-poke-v2",
+  "prompt_sha256": "3da207582395387c993bd26faf242f686d3fb2bcbffa6d0f8fe10559b06b5a4b",
+  "original_zero_attempts": 32,
+  "dose_panel_attempts": 96,
+  "branches": [
+    "two-arm block exchange",
+    "matched coordinated two-arm block practice without exchange"
+  ],
+  "doses": [
+    {
+      "dose": 0,
+      "teaching_clips": [],
+      "decisions": 0,
+      "archive_sha256": [],
+      "train_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "dose": 1,
+      "teaching_clips": [
+        "D1"
+      ],
+      "decisions": 50,
+      "archive_sha256": [
+        "d7836546aea9d459f745b6faf29ddc1f268c29f47f0d0c9c9784861d6f86db06"
+      ],
+      "train_sha256": "5bb3c387cc73ce61d5e5a579fe89f285afe15bbf6cb6f713959b91dc5c6eac9e"
+    },
+    {
+      "dose": 2,
+      "teaching_clips": [
+        "D1",
+        "D2"
+      ],
+      "decisions": 100,
+      "archive_sha256": [
+        "d7836546aea9d459f745b6faf29ddc1f268c29f47f0d0c9c9784861d6f86db06",
+        "3f4cd9a45378ab23d7271cb7a4dd756a63d3c300e96109d411c811919f62d23f"
+      ],
+      "train_sha256": "267e457c1b1db3758001c58daac8c6eeb1fa76a8e7d66d25cc8e32985482a438"
+    }
+  ]
+}

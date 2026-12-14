@@ -1,0 +1,53 @@
+model_name_or_path: /content/v12_1_work/outputs/stage1_sft_merged
+attn_implementation: sdpa
+moe_balancing: none
+expert_parallel_size: 1
+
+dataset: /content/v12_1_work/datasets/v12_3_stage3c_smpo_arrow
+
+chat_template: surgical_transfer/autonomous/gemma4-vlm-nothink.jinja
+force_chat_template: true
+pad_token: <pad>
+eos_token: <turn|>
+
+beta: 2.5
+initial_margin: 0.03
+target_margin: 0.12
+use_margin_schedule: true
+chosen_sft_ratio: 1.0
+loss_type: smooth_lower_bound
+
+max_length: 4096
+max_prompt_length: 3456
+
+use_peft: true
+lora_r: 32
+lora_alpha: 64
+lora_dropout: 0.05
+lora_target_modules: [q_proj, k_proj, v_proj, o_proj]
+
+bf16: true
+gradient_checkpointing: true
+per_device_train_batch_size: 1
+per_device_eval_batch_size: 1
+gradient_accumulation_steps: 8
+max_steps: 165
+learning_rate: 1.2e-05
+lr_scheduler_type: cosine
+warmup_steps: 15
+
+eval_strategy: steps
+eval_steps: 55
+generate_eval_examples: false
+save_strategy: steps
+save_steps: 55
+save_total_limit: 3
+save_only_model: true
+
+logging_steps: 5
+logging_first_step: true
+report_to: none
+dataloader_num_workers: 2
+seed: 423
+output_dir: /content/v12_1_work/outputs/stage3c_smpo
+overwrite_output_dir: true

@@ -1,0 +1,132 @@
+{
+  "comparison": {
+    "metric": "surgeon_predicted_keep",
+    "secondary_metric": "physical_handoff",
+    "unit": "fraction of scheduled starts",
+    "repeats": 3,
+    "baseline": {
+      "attempts": 12,
+      "malformed": 12,
+      "physical_handoff": 0.0,
+      "tip_to_dot_without_regrasp": 0.0,
+      "surgeon_predicted_keep": 0.0,
+      "joint_usable_grip_and_poke": 0.0,
+      "mean_v3_reward": 0.0
+    },
+    "trained": {
+      "attempts": 12,
+      "malformed": 0,
+      "physical_handoff": 0.833333,
+      "tip_to_dot_without_regrasp": 0.0,
+      "surgeon_predicted_keep": 0.416667,
+      "joint_usable_grip_and_poke": 0.0,
+      "mean_v3_reward": 0.223
+    },
+    "points": [
+      {
+        "seed": 7814201,
+        "baseline": {
+          "attempts": 4,
+          "malformed": 4,
+          "physical_handoff": 0.0,
+          "tip_to_dot_without_regrasp": 0.0,
+          "surgeon_predicted_keep": 0.0,
+          "joint_usable_grip_and_poke": 0.0,
+          "mean_v3_reward": 0.0
+        },
+        "trained": {
+          "attempts": 4,
+          "malformed": 0,
+          "physical_handoff": 1.0,
+          "tip_to_dot_without_regrasp": 0.0,
+          "surgeon_predicted_keep": 0.25,
+          "joint_usable_grip_and_poke": 0.0,
+          "mean_v3_reward": 0.1269
+        },
+        "primary_wins": 1,
+        "primary_losses": 0,
+        "primary_ties": 3,
+        "keep_wins": 1,
+        "keep_losses": 0,
+        "keep_ties": 3,
+        "handoff_wins": 4,
+        "handoff_losses": 0,
+        "handoff_ties": 0,
+        "poke_wins": 0,
+        "poke_losses": 0,
+        "poke_ties": 4
+      },
+      {
+        "seed": 7814211,
+        "baseline": {
+          "attempts": 4,
+          "malformed": 4,
+          "physical_handoff": 0.0,
+          "tip_to_dot_without_regrasp": 0.0,
+          "surgeon_predicted_keep": 0.0,
+          "joint_usable_grip_and_poke": 0.0,
+          "mean_v3_reward": 0.0
+        },
+        "trained": {
+          "attempts": 4,
+          "malformed": 0,
+          "physical_handoff": 0.75,
+          "tip_to_dot_without_regrasp": 0.0,
+          "surgeon_predicted_keep": 0.75,
+          "joint_usable_grip_and_poke": 0.0,
+          "mean_v3_reward": 0.3941
+        },
+        "primary_wins": 3,
+        "primary_losses": 0,
+        "primary_ties": 1,
+        "keep_wins": 3,
+        "keep_losses": 0,
+        "keep_ties": 1,
+        "handoff_wins": 3,
+        "handoff_losses": 0,
+        "handoff_ties": 1,
+        "poke_wins": 0,
+        "poke_losses": 0,
+        "poke_ties": 4
+      },
+      {
+        "seed": 7814221,
+        "baseline": {
+          "attempts": 4,
+          "malformed": 4,
+          "physical_handoff": 0.0,
+          "tip_to_dot_without_regrasp": 0.0,
+          "surgeon_predicted_keep": 0.0,
+          "joint_usable_grip_and_poke": 0.0,
+          "mean_v3_reward": 0.0
+        },
+        "trained": {
+          "attempts": 4,
+          "malformed": 0,
+          "physical_handoff": 0.75,
+          "tip_to_dot_without_regrasp": 0.0,
+          "surgeon_predicted_keep": 0.25,
+          "joint_usable_grip_and_poke": 0.0,
+          "mean_v3_reward": 0.1482
+        },
+        "primary_wins": 1,
+        "primary_losses": 0,
+        "primary_ties": 3,
+        "keep_wins": 1,
+        "keep_losses": 0,
+        "keep_ties": 3,
+        "handoff_wins": 3,
+        "handoff_losses": 0,
+        "handoff_ties": 1,
+        "poke_wins": 0,
+        "poke_losses": 0,
+        "poke_ties": 4
+      }
+    ]
+  },
+  "gpus": 1,
+  "hardware": "H100",
+  "elapsed_seconds": 2278,
+  "freeze_sha256": "d21183099c5fb7eee07c5fe8c6c976db73ba1c05bfb5f75d96432383b9cffe84",
+  "runtime_sha256": "45625b4997dc6026104fce33d627c748aeeae89842913a2e4ff1d0810a307337"
+}

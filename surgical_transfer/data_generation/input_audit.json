@@ -1,0 +1,145 @@
+{
+  "counts": {
+    "sft_train": 1200,
+    "sft_validation": 36,
+    "stage3_train": 326,
+    "stage3_validation": 17,
+    "stage3c_train": 524,
+    "stage3c_validation": 34,
+    "probe": 96
+  },
+  "pairwise": {
+    "sft_train vs sft_validation": 0,
+    "sft_train vs stage3_train": 0,
+    "sft_train vs stage3_validation": 0,
+    "sft_train vs stage3c_train": 0,
+    "sft_train vs stage3c_validation": 0,
+    "sft_validation vs stage3_train": 0,
+    "sft_validation vs stage3_validation": 0,
+    "sft_validation vs stage3c_train": 0,
+    "sft_validation vs stage3c_validation": 0,
+    "stage3_train vs stage3_validation": 0,
+    "stage3_train vs stage3c_train": 204,
+    "stage3_train vs stage3c_validation": 0,
+    "stage3_validation vs stage3c_train": 0,
+    "stage3_validation vs stage3c_validation": 17,
+    "stage3c_train vs stage3c_validation": 0,
+    "probe vs sft_train": 0,
+    "probe vs sft_validation": 0,
+    "probe vs stage3_train": 0,
+    "probe vs stage3_validation": 0,
+    "probe vs stage3c_train": 0,
+    "probe vs stage3c_validation": 0
+  },
+  "protected_overlap": 0,
+  "files": {
+    "shards/shard1/sft_train_nominal_part000.parquet": {
+      "rows": 1800,
+      "sha256": "6c62c76bfa2c920748ebc189992d9079716abe4ff653e3bdc51a5454fec9573c"
+    },
+    "shards/shard1/sft_train_nominal_part001.parquet": {
+      "rows": 1800,
+      "sha256": "953b192c07003365740dbe003854e6812e6a44f0e13f980631809b61e1912794"
+    },
+    "shards/shard1/sft_train_nominal_part002.parquet": {
+      "rows": 1800,
+      "sha256": "06173645361dee993eb464b963f0631fe7ddccfea3d138e21be0b5450b4feabb"
+    },
+    "shards/shard1/sft_train_nominal_part003.parquet": {
+      "rows": 1800,
+      "sha256": "ea204fd04436e77f78cf0c7d21face3fc3e7bf3c1024349bab48c13d948e6e7f"
+    },
+    "shards/shard1/sft_train_nominal_part004.parquet": {
+      "rows": 1800,
+      "sha256": "4fa90671dc48ba94ab51e71e09edf74d483016b1d90718a7e30536da3a0a9f21"
+    },
+    "shards/shard2/sft_train_perturb_approach_part000.parquet": {
+      "rows": 1126,
+      "sha256": "4f696cee747ce9faafad20b5fe396a7f18bb1202effdae15dcb4d3e70d22f174"
+    },
+    "shards/shard2/sft_train_perturb_approach_part001.parquet": {
+      "rows": 1106,
+      "sha256": "f7c878b2745995e519ce8bb68f7876a106e9d8aff742050fc73527c18c9f6cb1"
+    },
+    "shards/shard2/sft_train_perturb_approach_part002.parquet": {
+      "rows": 1097,
+      "sha256": "0054ab42309a25bf470ee20b8f8158f9e6a532fe3f3cee45ed72614e85a2863f"
+    },
+    "shards/shard2/sft_train_perturb_approach_part003.parquet": {
+      "rows": 1111,
+      "sha256": "d67253307cd55f3d68246a245389d59243af8e9e0057bc72f43f3dc98c352b41"
+    },
+    "shards/shard2/sft_train_perturb_approach_part004.parquet": {
+      "rows": 528,
+      "sha256": "0e08d68962692feee0cb19141833f6e3b2019164cbbb0d8fdee6d93aab704d57"
+    },
+    "shards/shard3/sft_train_perturb_missed_bite_part000.parquet": {
+      "rows": 1301,
+      "sha256": "68b7e4797d4837bf9f6e68e33b763aab75afa05121d9805e1a204e193dc7b126"
+    },
+    "shards/shard3/sft_train_perturb_missed_bite_part001.parquet": {
+      "rows": 1289,
+      "sha256": "dfecfd5616172f22f5c92948c9b5665d1bc872ca395d7872560407435d3c0954"
+    },
+    "shards/shard3/sft_train_perturb_missed_bite_part002.parquet": {
+      "rows": 651,
+      "sha256": "152f84567e9c426a312ea84d456ec14cafed1d4036118d878d9a1739f7daf5a0"
+    },
+    "shards/shard3/sft_validation_nominal_part000.parquet": {
+      "rows": 432,
+      "sha256": "ab9cb7f786f93bf2c4c1bb9060a1d0c568273f0528454a272e65dda079c1211a"
+    },
+    "shards/shard3/sft_validation_perturb_approach_part000.parquet": {
+      "rows": 134,
+      "sha256": "cb089bc4a8164ca1bfd06a04ebe5ae2030c83b649a86daafd4fee0f6c1491c92"
+    },
+    "datasets/v12_3_stage3_smpo_arrow/dataset_dict.json": {
+      "sha256": "88b5b05fc757e76e7edc779db90e96cb6d76538b93165d6ce962a818801babf4"
+    },
+    "datasets/v12_3_stage3_smpo_arrow/dataset_meta.json": {
+      "sha256": "f7a9252db9d42f57e7375e669ecd80ad4c90d8a0e03a5a44336d6be2cd3724ab"
+    },
+    "datasets/v12_3_stage3_smpo_arrow/train/data-00000-of-00001.arrow": {
+      "sha256": "f7efbc8e2a4329af3be8cd857cdce2361f4abeb6308a473bb2edc33b22524adc"
+    },
+    "datasets/v12_3_stage3_smpo_arrow/train/dataset_info.json": {
+      "sha256": "9b5eb2f41e12d7481219fc62600632d3087df9f63e9d7921aa10ecfd4d4328f1"
+    },
+    "datasets/v12_3_stage3_smpo_arrow/train/state.json": {
+      "sha256": "3161071472db74537c5aaedc21273872deb2ee0c3cd33e8eeaf90acf2d071bc4"
+    },
+    "datasets/v12_3_stage3_smpo_arrow/validation/data-00000-of-00001.arrow": {
+      "sha256": "5fdb6384334278b3396f9cf8956ddf0f1feff4f1062e456c395da488bdfd1afa"
+    },
+    "datasets/v12_3_stage3_smpo_arrow/validation/dataset_info.json": {
+      "sha256": "9b5eb2f41e12d7481219fc62600632d3087df9f63e9d7921aa10ecfd4d4328f1"
+    },
+    "datasets/v12_3_stage3_smpo_arrow/validation/state.json": {
+      "sha256": "84879d0e2cc0d9781a23071dce6174359c3e55135dccbfd9756622e66f2e7900"
+    },
+    "datasets/v12_3_stage3c_smpo_arrow/dataset_dict.json": {
+      "sha256": "88b5b05fc757e76e7edc779db90e96cb6d76538b93165d6ce962a818801babf4"
+    },
+    "datasets/v12_3_stage3c_smpo_arrow/dataset_meta.json": {
+      "sha256": "f77917452def89ab17a91635640e8def3e528a021cf96196eefc2df3f6543bc9"
+    },
+    "datasets/v12_3_stage3c_smpo_arrow/train/data-00000-of-00001.arrow": {
+      "sha256": "58c35ced4a3994cf9b50670e9ffcb955dad7c678cf3c17487ddb6f0a11fece32"
+    },
+    "datasets/v12_3_stage3c_smpo_arrow/train/dataset_info.json": {
+      "sha256": "9b5eb2f41e12d7481219fc62600632d3087df9f63e9d7921aa10ecfd4d4328f1"
+    },
+    "datasets/v12_3_stage3c_smpo_arrow/train/state.json": {
+      "sha256": "f817e88df2c4ff41e167089ba08e693aa3061390a7d75121c0f48edf17683a0a"
+    },
+    "datasets/v12_3_stage3c_smpo_arrow/validation/data-00000-of-00001.arrow": {
+      "sha256": "6116d2d55ec4400e810cd301baa6391da98236ed6aff056b96f19c71ce19aae3"
+    },
+    "datasets/v12_3_stage3c_smpo_arrow/validation/dataset_info.json": {
+      "sha256": "9b5eb2f41e12d7481219fc62600632d3087df9f63e9d7921aa10ecfd4d4328f1"
+    },
+    "datasets/v12_3_stage3c_smpo_arrow/validation/state.json": {
+      "sha256": "9754a2377d3f4b0a948051b764ee7ee04fe9393eeccb8bd1a2e90f5731ce6716"
+    }
+  }
+}

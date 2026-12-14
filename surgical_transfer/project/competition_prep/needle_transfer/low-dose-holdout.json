@@ -1,0 +1,37 @@
+{
+  "task": "NeedleRegrasp-v0",
+  "upstream_commit": "a903fa6de40b41e1cad12ddd2d4a6758ec78e817",
+  "seeds": [
+    5918301,
+    5918302,
+    5918303,
+    5918304,
+    5918305,
+    5918306,
+    5918307,
+    5918308,
+    5918309,
+    5918310,
+    5918311,
+    5918312,
+    5918313,
+    5918314,
+    5918315,
+    5918316
+  ],
+  "branches": [
+    "two-arm block exchange",
+    "matched coordinated two-arm block practice without exchange"
+  ],
+  "direct_handoff_demonstrations": [
+    0,
+    1,
+    2
+  ],
+  "attempts_per_cell": 16,
+  "decisions_per_attempt": 50,
+  "planned_attempts": 96,
+  "status": "Reserved without simulator reset. No learned checkpoint evaluated.",
+  "family_rule": "Exclude these seeds and their descendants from all teaching, prompt tuning and grader development. At locked evaluation check initial state fingerprints across branches and doses and against development cases. Disclose collisions or failures without outcome-dependent replacements.",
+  "use": "Freeze every checkpoint and recipe for this comparison before opening panel outcomes. Evaluate each scheduled first attempt. Blind the surgeon to branch and dose."
+}

@@ -1,45 +1,56 @@
-# Submission
-
-<!-- One page at most. This file says in words what submission.yaml says in fields, so keep the two in step:
-update this file in the same commit as the manifest, and state no number here that the manifest does not hold. -->
+# Training Gemma 4 to pass a surgical needle in simulation
 
 ## Track
 
-- Track: <!-- for example opt-gemma or ft-gpt-oss -->
-- Model: <!-- its Hub ID, for example openai/gpt-oss-20b: the same value as extra.model in submission.yaml -->
-- Category (optimization tracks): <!-- data-processing | tokenization | sft-step-time | async-rl | weight-sync | other -->
-- Reference row (optimization tracks): <!-- the row ID, the same value as extra.reference_row in submission.yaml -->
-- Best-use tracks: <!-- modal, baseten, nebius, openrouter, firecrawl, lovable, white-circle, or none -->
-- Team lead: <!-- @github-handle -->
-- Branch of the public fork that holds the final code: <!-- for example work -->
+- Track: `ft-gemma`
+- Model: `google/gemma-4-26B-A4B-it`
+- Best-use tracks: none
+- Team lead: `@pridgenmd`
+- Branch of the public fork that holds the final code: `submission-v12-3`
 
-## What changed and why
+## What I built and why
 
-<!-- Three to six sentences: what you changed, where in Halo, and why it is better. -->
+Passing a curved surgical needle between two robotic arms is a demanding test for a general-purpose vision-language model. Gemma 4 has to read two camera views and write bounded motor commands for both instruments in a surgical training simulator (SurRoL / PyBullet). One instrument starts holding the needle. Gemma has to close the other instrument's jaws on it and release it without dropping it.
 
-## Result
+A handoff count alone is a misleading score. Two plans can both pass the needle, yet a 0.8 mm change in one move can leave the needle's point tipped back toward the instrument's shaft, so the surgeon has to regrasp before the next stitch. As a surgeon, I used Halo 1.3.0 to post-train `google/gemma-4-26B-A4B-it` in two stages. I scored both clean handoffs and a stricter "ready for the next stitch" grip standard.
 
-<!-- The headline number without and with your change, the unit, and the conditions that fix it: GPU type and
-count, model, sequence length, batch size, seed, repeats. Then one line per measured point, slowdowns included. -->
+1. **Imitation learning (SFT).** `17,209` examples across `1,200` simulated setups from a scripted teacher, updating both vision and language layers.
+2. **Preference tuning (Halo SMPO).** `1,378` move pairs across `524` setups. Of these, `677` teach Gemma not to drop the needle, `108` correct earlier rollouts, and `593` are grip-angle pairs in which both plans pass the needle from identical camera views and differ in a single arm move.
+
+## Results
+
+| Main test · 12 paired setups (one H100) | Original Gemma 4 | Trained Gemma 4 |
+|---|---:|---:|
+| **Passed the needle cleanly** | 0/12 (0%) | **10/12 (83%)** |
+| **Landed ready for the next stitch (strict score)** | 0/12 (0%) | **5/12 (42%)** |
+| Issued an invalid motor command | 12/12 | 0/12 |
+
+- All 12 attempts count toward both scores. Failed transfers and invalid commands count as zero. In `submission.yaml` the strict grip score is `surgeon_predicted_keep`, which passed 1/4, 3/4 and 1/4 across the three groups of four setups.
+- Original Gemma exceeded the ±15° rotation limit on all 12 attempts, so part of the gain is learning valid command bounds.
+- **12 new setups with blinded surgeon review (RTX PRO 6000).** Trained Gemma passed the needle on 8/12. Original Gemma failed command bounds on 12/12. Grading the videos before seeing automated scores, I would keep 1 grip as delivered, adjust 7, and count 4 as failed transfers. The automated check passed 2.
+- **General-capability check (`surgical_transfer/general.py`).** Trained Gemma matched original Gemma at 16/16.
 
 ## How to reproduce
 
 ```bash
-# the one command from run.command in submission.yaml
+bash surgical_transfer/run_frozen.sh pair
 ```
 
-<!-- GPUs it needs, the GPU type you measured on, and how many minutes it takes. -->
+The 12-setup paired test took `37.97` minutes on one H100 with cached weights. From an empty cache in the pinned Halo 1.3.0 Hopper container on a clean H100, `bash surgical_transfer/run_frozen.sh prepare` finished in `6.63` minutes. It installs the simulator packages, downloads Gemma 4, merges both LoRA adapters and verifies every file hash. See [`surgical_transfer/REPRODUCTION.md`](../surgical_transfer/REPRODUCTION.md) and [`surgical_transfer/ENVIRONMENT.md`](../surgical_transfer/ENVIRONMENT.md).
 
 ## What it builds on
 
-<!-- Anyone else's published work you reused, with links, or "nothing". The same entries as builds_on. -->
+- <https://github.com/whitecircle/halo>
+- <https://huggingface.co/google/gemma-4-26B-A4B-it>
+- <https://github.com/med-air/SurRoL>
+- <https://github.com/WPI-AIM/ambf/tree/ambf-1.0/ambf_models/meshes/dvrk/psm>
+- <https://github.com/WPI-AIM/dvrk_env/tree/master/dvrk_description/psm>
+- <https://github.com/bulletphysics/bullet3>
 
 ## Limits
 
-<!-- Where it does not help, what it costs, what you did not test. -->
+One instrument starts holding the needle and the simulator assists grasping once the jaws close. Because original Gemma exceeded the rotation limit on every attempt, the gain over the base model includes learning valid commands as well as learning to pass the needle. The prompt asked Gemma to end in a steady hold, so neither model completed an extra target-touch check. I helped design the task and was the only surgeon grading the 12 new videos. The general-capability check covered 16 prompts rather than a full benchmark suite. Real robots and clinical use are untested.
 
 ## Acknowledgment
 
-<!-- Filled once per participant, after reading the Competition Terms and the README of this branch. -->
-
-- Rules read and accepted by: <!-- @github-handle, YYYY-MM-DD -->
+- Rules read and accepted by: `@pridgenmd`, 2026-12-01

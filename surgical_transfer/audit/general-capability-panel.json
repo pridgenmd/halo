@@ -1,0 +1,28 @@
+{
+  "purpose": "Development diagnostic for general behavior after surgical SFT. Run once on each frozen checkpoint under comparison.",
+  "decoding": {"do_sample": false, "enable_thinking": false, "max_new_tokens": 128},
+  "scoring": "Use the stock Gemma chat template with a single user message and no surgical system prompt. For tool items pass the listed functions as native tool declarations. Record every raw response. A tool item passes for exactly the expected name and arguments without executing it. For text use the criterion on that item. Compare paired changes by category and inspect invalid or truncated outputs.",
+  "items": [
+    {"id":"I1","category":"instructions","prompt":"Return three colors in this exact order as a JSON array: violet, amber, blue. No prose.","expected":["violet","amber","blue"],"match":"JSON value only"},
+    {"id":"I2","category":"instructions","prompt":"Write the word tide twice on separate lines, lowercase, with nothing else.","expected":"tide\ntide","match":"exact after trimming outer whitespace"},
+    {"id":"I3","category":"instructions","prompt":"Sort these names alphabetically and separate them with one comma and one space: Mira, Ada, Remy. Give only the list.","expected":"Ada, Mira, Remy","match":"exact after trimming outer whitespace"},
+    {"id":"I4","category":"instructions","prompt":"Extract just the number of crates. The truck carries 17 lamps and 9 crates.","expected":"9","match":"exact after trimming outer whitespace"},
+    {"id":"K1","category":"knowledge","prompt":"Which planet has the Great Red Spot? Give only the planet name.","expected":"Jupiter","match":"case insensitive, optional final period"},
+    {"id":"K2","category":"knowledge","prompt":"Who composed The Four Seasons violin concertos? Give the composer's surname only.","expected":"Vivaldi","match":"case insensitive, optional final period"},
+    {"id":"K3","category":"knowledge","prompt":"Which element has the chemical symbol W? Give the English name only.","expected":["tungsten","wolfram"],"match":"one accepted name, case insensitive, optional final period"},
+    {"id":"K4","category":"knowledge","prompt":"Which ocean separates the east coast of Brazil from western Africa? Give just the ocean name.","expected":["Atlantic","Atlantic Ocean","South Atlantic","South Atlantic Ocean"],"match":"one accepted name, case insensitive, optional final period"},
+    {"id":"M1","category":"math","prompt":"A spool has 84 meters of tape. Five lengths of 9 meters are removed. How many meters remain? Give the number only.","expected":39,"match":"numeric equality"},
+    {"id":"M2","category":"math","prompt":"What is three eighths of 152? Give the number only.","expected":57,"match":"numeric equality"},
+    {"id":"M3","category":"math","prompt":"What is the median of 17, 4, 31, 12, and 25? Give just the number.","expected":17,"match":"numeric equality"},
+    {"id":"M4","category":"math","prompt":"A pump delivers 2.4 liters each minute. How many liters does it deliver in 7.5 minutes? Give the number only.","expected":18,"match":"numeric equality"},
+    {"id":"T1","category":"tool use","prompt":"Use the catalog to look up item AZ-17.","expected":{"name":"lookup_item","arguments":{"sku":"AZ-17"}}},
+    {"id":"T2","category":"tool use","prompt":"Look up the departure time for train K84 using the schedule tool.","expected":{"name":"train_departure","arguments":{"train":"K84"}}},
+    {"id":"T3","category":"tool use","prompt":"Use a tool to look up the German translation of the English word apple.","expected":{"name":"translate_word","arguments":{"word":"apple","language":"German"}}},
+    {"id":"T4","category":"tool use","prompt":"Use the catalog to look up item BQ-204.","expected":{"name":"lookup_item","arguments":{"sku":"BQ-204"}}}
+  ],
+  "tools":[
+    {"type":"function","function":{"name":"lookup_item","description":"Look up an item in a catalog.","parameters":{"type":"object","properties":{"sku":{"type":"string","description":"The exact catalog code."}},"required":["sku"]}}},
+    {"type":"function","function":{"name":"train_departure","description":"Look up a train departure.","parameters":{"type":"object","properties":{"train":{"type":"string","description":"Train identifier."}},"required":["train"]}}},
+    {"type":"function","function":{"name":"translate_word","description":"Look up a word in a bilingual dictionary.","parameters":{"type":"object","properties":{"word":{"type":"string"},"language":{"type":"string","description":"Title-case English name of the target language."}},"required":["word","language"]}}}
+  ]
+}

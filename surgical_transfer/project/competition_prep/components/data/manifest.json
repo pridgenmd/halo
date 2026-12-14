@@ -1,0 +1,167 @@
+{
+  "stages": {
+    "exchange": {
+      "path": "exchange/messages.jsonl",
+      "sha256": "ba276e4fe113ad43464ed60974a15f8241aa5b7cfe10dbb4e0974b6ceceef109",
+      "decisions": 84,
+      "episodes": [
+        {
+          "seed": 183202,
+          "decisions": 3
+        },
+        {
+          "seed": 183203,
+          "decisions": 3
+        },
+        {
+          "seed": 183204,
+          "decisions": 3
+        },
+        {
+          "seed": 183205,
+          "decisions": 46
+        },
+        {
+          "seed": 183206,
+          "decisions": 11
+        },
+        {
+          "seed": 194301,
+          "decisions": 18
+        }
+      ]
+    },
+    "no-exchange": {
+      "path": "no-exchange/messages.jsonl",
+      "sha256": "4fc74a54d505ff3b7faaee43c9693ade7cba64200e97ddd8714533d0f86ca6bd",
+      "decisions": 84,
+      "episodes": [
+        {
+          "seed": 183202,
+          "decisions": 3,
+          "evidence": {
+            "183202/grade.json": "232b13f1045135ba09daa633981b3dfc37ca6c283990188585d1234fb50cc243",
+            "183202/provenance.jsonl": "f66074ad2cfd151218f5c011343e00da3bddea5fd834c26f6ecfa1842653b7b0",
+            "183202/trajectory.npz": "07a6c56627a6f01fd74fff5133f40921c3a99172a58818b07bf07b20863276c4"
+          }
+        },
+        {
+          "seed": 183203,
+          "decisions": 3,
+          "evidence": {
+            "183203/grade.json": "5809d36a520f5ff8e17e7f6cb8d249c0f55333ea70ba865f02b9a55b917471aa",
+            "183203/provenance.jsonl": "82e6a6f1935b5690270e273eaf004e07a9198559d6cf88b2a9fa88d8ad7dd618",
+            "183203/trajectory.npz": "d9d8bd795d9413d28a3b8b7bef250762ea8dc280e81de84a87db183cfd49ef66"
+          }
+        },
+        {
+          "seed": 183204,
+          "decisions": 3,
+          "evidence": {
+            "183204/grade.json": "ef4cd09d6347584f0def1ccfb5ac1973102447c4f44276f92c74bced3a2bfcf5",
+            "183204/provenance.jsonl": "6524bc18868b9aa72f9b8b73eb1865c4a314f33ded85adff0d179375f0e26c55",
+            "183204/trajectory.npz": "80ceb0e6427f5c3e80d39a5677eac1af0bcb7756a5f012cd1be6f1896bbe8c40"
+          }
+        },
+        {
+          "seed": 183205,
+          "decisions": 46,
+          "evidence": {
+            "183205/grade.json": "cb8ea46409848fffd7b0ed9b1b2861f48e6b991ca05c9806f3f98eed3f012f10",
+            "183205/provenance.jsonl": "9ae8375595504d9efcc57aa4aea31ec3e1693ed7924b2c4b73fc7e8efc29f59a",
+            "183205/trajectory.npz": "792109c4beca41b3730e257db5fb8d9afecab9a06a0a02379bb7d3a82c2835fc"
+          }
+        },
+        {
+          "seed": 183206,
+          "decisions": 11,
+          "evidence": {
+            "183206/grade.json": "b6663b1bc46d2ebfbd1037eb179e7b01ada917ef4c1b21700e2fe2c152faee00",
+            "183206/provenance.jsonl": "3cd94d195381b06c874c6fd33ddf8bcaac7f6b13b95139f7435e321c390b0203",
+            "183206/trajectory.npz": "fe080653d78a2e7da11bf629d8bdd140e2d0d338a599fc6d7021613a41b7f3d5"
+          }
+        },
+        {
+          "seed": 194301,
+          "decisions": 18,
+          "evidence": {
+            "194301/grade.json": "39fdfe8b71c965a44c6aec79371dc7132cfed7ccf89bf001c32f6089bb4f39e7",
+            "194301/provenance.jsonl": "88c314c73161318b8649907e874b4e3583616510d234b1c453d42e8dc14b8ab2",
+            "194301/trajectory.npz": "1810649f47ae6e405506b91fd2fd03ce9b400a906494444d7bbdf9ea266cff3a"
+          }
+        }
+      ]
+    },
+    "shared-pickup": {
+      "path": "shared-pickup/messages.jsonl",
+      "sha256": "977326928ba0d56ca4e34598e251f0b446a810b1d891b815849ddccdb9482fc7",
+      "decisions": 254,
+      "episodes": [
+        {
+          "seed": 872311,
+          "decisions": 42,
+          "psm": 1,
+          "evidence": {
+            "872311-psm1/grade.json": "fb58bea67f87b9aa243113d4a0e14cf5d3d5fc521497a78e13c14980b8f98525",
+            "872311-psm1/trajectory.json": "6a8b6d37cda462a9d787fa88cbc3d0fa6518021307194c7952b6c042e14b688a"
+          }
+        },
+        {
+          "seed": 872311,
+          "decisions": 47,
+          "psm": 2,
+          "evidence": {
+            "872311-psm2/grade.json": "4214f46836af8de58347e1d4916245f75efbc9580749fac4a6fc2f6266a92b9d",
+            "872311-psm2/trajectory.json": "90d28d906c2fedacb071383737db8d94373da43896a8699638ef87039ef4b979"
+          }
+        },
+        {
+          "seed": 872312,
+          "decisions": 40,
+          "psm": 1,
+          "evidence": {
+            "872312-psm1/grade.json": "199adccc1bebe58ce4bbbbc1ed126a091ed3484decc6897a079c0aaa968a4eee",
+            "872312-psm1/trajectory.json": "5a4c4a8dbb968a5c76d7ec39e6e3244f0aaff60208c3301deb34c9857dc158cd"
+          }
+        },
+        {
+          "seed": 872312,
+          "decisions": 40,
+          "psm": 2,
+          "evidence": {
+            "872312-psm2/grade.json": "d6c4d286838ef05bd9a317ee55957116db6116d59460a2df6ed738ad25056edb",
+            "872312-psm2/trajectory.json": "e661739039526ddfbc3f8f3848cb4cfa385f773e3282e7d17dbd28800239215f"
+          }
+        },
+        {
+          "seed": 872313,
+          "decisions": 39,
+          "psm": 1,
+          "evidence": {
+            "872313-psm1/grade.json": "c067ead6e51566383cc8b4c5ee27533c2bceeeabf6d9e1f186c4d9056c1c06ad",
+            "872313-psm1/trajectory.json": "8bb61ab4d6e75a2da7461e133f34eae17fd948926929ab84e911b54057b745be"
+          }
+        },
+        {
+          "seed": 872313,
+          "decisions": 46,
+          "psm": 2,
+          "evidence": {
+            "872313-psm2/grade.json": "193d9563c5cfcf914e6ac21d24c4fb3eec0637ee0f730d013f6f06bacd3739b4",
+            "872313-psm2/trajectory.json": "c1fd3e29c6b7ff3544562274a736c8a012f081e6faee9a52072c04d6f7181a1a"
+          }
+        }
+      ]
+    }
+  },
+  "branches": {
+    "exchange": [
+      "exchange",
+      "shared-pickup"
+    ],
+    "no-exchange": [
+      "no-exchange",
+      "shared-pickup"
+    ]
+  }
+}

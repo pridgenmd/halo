@@ -1,0 +1,29 @@
+{
+  "task_id": "needle-handoff-carry-stereo-v3",
+  "stereo": true,
+  "stereo_v2": false,
+  "stereo_v3": true,
+  "replan_every": 5,
+  "window_replan_every": 2,
+  "window_replan_start": 11,
+  "window_replan_end": 24,
+  "late_replan_every": null,
+  "late_replan_start": 30,
+  "candidate": [
+    "v12_1_stage1_sft_1292",
+    "v12_3_stage3c_smpo_55"
+  ],
+  "training_seed": 421,
+  "training_ranks": 1,
+  "halo_revision": "2ffbfc15639dc288163214618e17a2e76d63c1fa",
+  "evaluation_seeds": [
+    7814201,
+    7814211,
+    7814221
+  ],
+  "starts_per_seed": 4,
+  "actions_per_episode": 50,
+  "temperature": 0,
+  "primary": "surgeon_predicted_keep",
+  "secondary": "physical_handoff"
+}

@@ -1,0 +1,163 @@
+[
+  {
+    "name": "ansitable",
+    "version": "1.2.0",
+    "kind": "wheel",
+    "url": "https://files.pythonhosted.org/packages/bb/4d/818a0e43a3d674c5191f0d98ad408e87694553e612d2c6e9770ff3b573bc/ansitable-1.2.0-py3-none-any.whl",
+    "sha256": "79e08e9d6bc9976a8f4a5c8deb9648adbcd8a3ce168f4fcc964aa026ca2f2692"
+  },
+  {
+    "name": "catkin-pkg",
+    "version": "1.1.1",
+    "kind": "wheel",
+    "url": "https://files.pythonhosted.org/packages/3f/53/b5e80bac66d0db921ddbbe3c8d37198455c19302a29da1a434708c35c79d/catkin_pkg-1.1.1-py3-none-any.whl",
+    "sha256": "491d5b5f65dddfba801c5b75f7fb645f0f187a02bedc01a9fc24dcfbf1039211"
+  },
+  {
+    "name": "cloudpickle",
+    "version": "3.1.3",
+    "kind": "wheel",
+    "url": "https://files.pythonhosted.org/packages/a4/42/3b121b42b114919ffc6195a81c1c7065a465f62f46477fbdb87a07699e51/cloudpickle-3.1.3-py3-none-any.whl",
+    "sha256": "1654f4f18e416447210a63c5c25a135d65a292156aa5fa519dfa4baf7726dddb"
+  },
+  {
+    "name": "colored",
+    "version": "2.3.2",
+    "kind": "wheel",
+    "url": "https://files.pythonhosted.org/packages/ee/93/2cfa674b84be707dc0b1653b00f7da9270c78a8fd43f7d80f0d8b1f5ead9/colored-2.3.2-py3-none-any.whl",
+    "sha256": "f192e0545b7214f5479031495d14f4a46b29695650c46a50bf5bb8fb5cbd7893"
+  },
+  {
+    "name": "docutils",
+    "version": "0.23",
+    "kind": "wheel",
+    "url": "https://files.pythonhosted.org/packages/32/91/30151a39f7570f448ed84529390628a651d7f27c87d73c9b887f8189695e/docutils-0.23-py3-none-any.whl",
+    "sha256": "25d013af9bf23bc1c7b2b093dff4208166c53a94786c9e447808335ef1185fea"
+  },
+  {
+    "name": "gym",
+    "version": "0.26.2",
+    "kind": "sdist",
+    "url": "https://files.pythonhosted.org/packages/ab/b1/eb05a423eb801ab7d0715d6a3b28d92589e30b437052553df19ca2087240/gym-0.26.2.tar.gz",
+    "sha256": "e0d882f4b54f0c65f203104c24ab8a38b039f1289986803c7d02cdbe214fbcc4"
+  },
+  {
+    "name": "gym-notices",
+    "version": "0.1.0",
+    "kind": "wheel",
+    "url": "https://files.pythonhosted.org/packages/41/55/55d157aa8693090954fc9639bf27218240517c3bc7afa6e97412da6ebfd9/gym_notices-0.1.0-py3-none-any.whl",
+    "sha256": "a943af4446cb619d04fd1e470b9272b4473e08a06d1c7cc9005755a4a0b8c905"
+  },
+  {
+    "name": "matplotlib",
+    "version": "3.11.2",
+    "kind": "wheel",
+    "url": "https://files.pythonhosted.org/packages/b8/90/2b3fd67ee273163faeda6d514be70b5596eaa0fd77b60ffc294ad0b34f5f/matplotlib-3.11.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "sha256": "df4f7784aca81a94f254c0a2767d592ee25f407e488f5fa7203e51093fb6ca27"
+  },
+  {
+    "name": "opencv-python-headless",
+    "version": "5.0.0.93",
+    "kind": "wheel",
+    "url": "https://files.pythonhosted.org/packages/9b/21/f6ef335f6e65724aa78b8d792b48d40a48c381715f1e62f5a5049e09d07e/opencv_python_headless-5.0.0.93-cp37-abi3-manylinux_2_28_x86_64.whl",
+    "sha256": "ed709fdf9aa0bd1f2ed8549e71d19449b03a675bb581eb292285f6861953be37"
+  },
+  {
+    "name": "pgraph-python",
+    "version": "1.0.0",
+    "kind": "wheel",
+    "url": "https://files.pythonhosted.org/packages/76/7c/faef5a489310236f43f0553d6982278e6e6a859f2a6bbf3c7cad2abe16ee/pgraph_python-1.0.0-py3-none-any.whl",
+    "sha256": "0f5fe00ea05473e8eee70861a004e4e2541ba3424e14213d9ec249bbc21f69cf"
+  },
+  {
+    "name": "progress",
+    "version": "1.6.1",
+    "kind": "wheel",
+    "url": "https://files.pythonhosted.org/packages/42/59/123aee44a039b212cfb8d90be1adf06496a99b313ee1683aadf90b3d9799/progress-1.6.1-py3-none-any.whl",
+    "sha256": "5239f22f305c12fdc8ce6e0e47f70f21622a935e16eafc4535617112e7c7ea0b"
+  },
+  {
+    "name": "pybullet",
+    "version": "3.2.7",
+    "kind": "sdist",
+    "url": "https://files.pythonhosted.org/packages/de/95/b9a98cd4ed948d4f25a7d0b13cb0c1f87e58dc6d113be9e18940641eb25f/pybullet-3.2.7.tar.gz",
+    "sha256": "042879db8d101ac7590dee475fc6aded508b85fe1273fdbbfde1d88bd200e14f"
+  },
+  {
+    "name": "robot-descriptions",
+    "version": "2.0.0",
+    "kind": "wheel",
+    "url": "https://files.pythonhosted.org/packages/07/98/8c2e60b168f5ff521518e0831752a4c4d31cbb55ba0f1c6344432ac08577/robot_descriptions-2.0.0-py3-none-any.whl",
+    "sha256": "70775f12d489cb1c7e10deb93bbee920b242205bd2f08ce4f79fdc70ea662cde"
+  },
+  {
+    "name": "roboticstoolbox-python",
+    "version": "1.4.4",
+    "kind": "wheel",
+    "url": "https://files.pythonhosted.org/packages/24/1c/76d8443605f2cf2db585ba49d4d6c97b40c65c6fee1a23f3aa7ca1db1911/roboticstoolbox_python-1.4.4-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "sha256": "76422da7e91508495677d726e65508df0b0f523067cdef023b2307a4309ac996"
+  },
+  {
+    "name": "rospkg",
+    "version": "1.6.3",
+    "kind": "wheel",
+    "url": "https://files.pythonhosted.org/packages/15/63/327d25d91af32209b394abe5626706c4b7ad5a4812cc464a4e3a2be6916f/rospkg-1.6.3-py3-none-any.whl",
+    "sha256": "162dd71eccdd7ead29f5607e635b3e0793ced84952e5cf217e38b9a905855323"
+  },
+  {
+    "name": "rtb-data",
+    "version": "2.0.0",
+    "kind": "wheel",
+    "url": "https://files.pythonhosted.org/packages/aa/5e/09d87dea0f29c121d3807dbc256c5500c5950570bb44be1552671baf3265/rtb_data-2.0.0-py3-none-any.whl",
+    "sha256": "ecbcad669eb4d91ef971311640683eab19e2310f2a2be5c04fa5d32c6f0efce6"
+  },
+  {
+    "name": "spatialgeometry",
+    "version": "1.4.2",
+    "kind": "wheel",
+    "url": "https://files.pythonhosted.org/packages/f1/cf/45ea9531496abf4dff4d0ad8603b0cc61ef5decda7a3c17994a6003b94e4/spatialgeometry-1.4.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "sha256": "d8728f6a8ffbc35147b2756b36c5833a865599a5d6a8174fe6cad1b8064b6d16"
+  },
+  {
+    "name": "spatialmath-python",
+    "version": "1.1.19",
+    "kind": "wheel",
+    "url": "https://files.pythonhosted.org/packages/96/70/381026c2430fac089933a6801fd8f7fb7157e5eaf12f1901c361c662a83a/spatialmath_python-1.1.19-py3-none-any.whl",
+    "sha256": "e0a0510a05abd0333337873b847162f73152ca355e23e560c15a22878ec57a33"
+  },
+  {
+    "name": "xacro",
+    "version": "2.1.1",
+    "kind": "wheel",
+    "url": "https://files.pythonhosted.org/packages/93/6b/3fcfd8589d0e319f5fb56f105acbe791198fd36bb54469a91fbe49d828c4/xacro-2.1.1-py3-none-any.whl",
+    "sha256": "c3b330ebd984a3bce6d6482e0047eae5c5333fedd49b30b9b6df863a086b35f7"
+  },
+  {
+    "name": "xacrodoc",
+    "version": "2.0.2",
+    "kind": "wheel",
+    "url": "https://files.pythonhosted.org/packages/1b/1e/6f713278488a0bdb58c138fc133c14b3f6e4c92cf4466ee5c888bb515772/xacrodoc-2.0.2-py3-none-any.whl",
+    "sha256": "c784ba26d1e311f291d9746540c57194718a10d5497d15967116fa429da12978"
+  },
+  {
+    "name": "pip",
+    "version": "25.0.1",
+    "kind": "build",
+    "url": "https://files.pythonhosted.org/packages/c9/bc/b7db44f5f39f9d0494071bddae6880eb645970366d0a200022a1a93d57f5/pip-25.0.1-py3-none-any.whl",
+    "sha256": "c46efd13b6aa8279f33f2864459c8ce587ea6a1a59ee20de055868d8f7688f7f"
+  },
+  {
+    "name": "setuptools",
+    "version": "80.9.0",
+    "kind": "build",
+    "url": "https://files.pythonhosted.org/packages/a3/dc/17031897dae0efacfea57dfd3a82fdd2a2aeb58e0ff71b77b87e44edc772/setuptools-80.9.0-py3-none-any.whl",
+    "sha256": "062d34222ad13e0cc312a4c02d73f059e86a4acbfbdea8f8f76b28c99f306922"
+  },
+  {
+    "name": "wheel",
+    "version": "0.45.1",
+    "kind": "build",
+    "url": "https://files.pythonhosted.org/packages/0b/2c/87f3254fd8ffd29e4c02732eee68a83a1d3c346ae39bc6822dcbcb697f2b/wheel-0.45.1-py3-none-any.whl",
+    "sha256": "708e7481cc80179af0e556bbf0cc00b8444c7321e2700b8d8580231d13017248"
+  }
+]
