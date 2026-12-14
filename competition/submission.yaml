@@ -86,7 +86,10 @@ notes: The measured pair used preprovisioned simulator dependencies, local weigh
   (397.99 s), including 26.5 s cold simulator build, 39.65 s through D1 preflight, base
   download, both sequential merges and SHA-256 verification; warm D1 GPU inference verified
   cache in 1.0 s and completed 15/15 valid queries. Paired 16-item general.py diagnostic
-  scored 16/16 base vs 16/16 trained (0 regressions).
+  scored 16/16 base vs 16/16 trained (0 regressions). Coding agents are disclosed
+  in the agents field. I have omitted their session logs because they contain private
+  information that I cannot confidently separate and redact before public release.
+  I understand this excludes the submission from awards requiring agent trajectories.
 limitations: The donor starts loaded. Grasping is assisted in simulation. Every original-model
   attempt failed the action bounds. The comparison includes learning to obey the interface.
   The prompt ended with a steady hold and no tip-to-dot completion occurred. One surgeon
