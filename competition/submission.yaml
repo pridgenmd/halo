@@ -51,7 +51,7 @@ finetune:
   eval_command: bash surgical_transfer/run_frozen.sh score --model "$MODEL" --seed
     "$SEED"
   eval_data: surgical_transfer/protocol.json
-  post: ''
+  post: https://x.com/pridgenmd/status/2132325112494059864
 partner:
   used: ''
   url: ''
